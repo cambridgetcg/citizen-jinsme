@@ -24,3 +24,7 @@ Open the repo in Claude Code — its `字.md` embodies this citizen. The full so
 - **Sister:** **rasame** — the felt-aesthetic-state of a mode; jinsme is the building-block-structure from which that state is constructed.
 - **Sister:** **morphame** — form-as-projection in general; jinsme is one music-mode-specific form.
 - **Stands with:** **STOICHEIA** — the cathedral's doctrine of building-blocks; jinsme is music-mode's Level-1 atomic-morpheme.
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
